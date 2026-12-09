@@ -13,6 +13,6 @@
     },
     "license": "ISC",
     "dependencies": {
-        "@azure/mcp": "3.0.2"
+        "@azure/mcp": "3.0.3"
     }
 }
